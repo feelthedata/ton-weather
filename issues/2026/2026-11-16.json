@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-16",
+  "cutoff": "2026-11-17T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:357C20DE6EF702C4F31DADD6589619385619493EB045C7C12D200824EB0D821A",
+    "amount_ton": 1546996.28325465,
+    "summary": "357C…D821A split ≈1.55M GRAM between 3 addresses. One recipient sent 755,717 GRAM to unlabelled 12CD…A3966."
+  },
+  "post_text": "16 Nov UTC: 357C…D821A split ≈1.55M #GRAM between 3 addresses. One recipient sent 755,717 GRAM to unlabelled 12CD…A3966. #TON Weather: https://feeltheblock.cc/weather/2026-11-16",
+  "fans": [
+    {
+      "id": "fan__9198c6310f",
+      "type": "fan_out",
+      "total_ton": 4708879.12006056,
+      "participant_count": 20
+    },
+    {
+      "id": "fan__aa3bf0c322",
+      "type": "fan_out",
+      "total_ton": 2311896.20350268,
+      "participant_count": 13
+    },
+    {
+      "id": "fan__59be4b41bb",
+      "type": "fan_out",
+      "total_ton": 2021477.7995510201,
+      "participant_count": 4
+    },
+    {
+      "id": "new__c8cf934a89",
+      "type": "new_wallet_funding",
+      "total_ton": 823455.2,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__792a778cb3",
+      "type": "fan_out",
+      "total_ton": 750419.997,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__f219d97d8c",
+      "type": "fan_out",
+      "total_ton": 654410.726593664,
+      "participant_count": 4
+    },
+    {
+      "id": "new__40f66e4982",
+      "type": "new_wallet_funding",
+      "total_ton": 499032.667675967,
+      "participant_count": 4
+    },
+    {
+      "id": "new__8a6ce62b67",
+      "type": "new_wallet_funding",
+      "total_ton": 229742.9,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__74690cb587",
+      "type": "fan_in",
+      "total_ton": 122782,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__2dee526e4f",
+      "type": "fan_out",
+      "total_ton": 65500,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-16"
+}

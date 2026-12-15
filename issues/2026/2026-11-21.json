@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-21",
+  "cutoff": "2026-11-22T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "exchange",
+    "address": "0:FFCDD773037AA1D1EB93F8EB0C8A57ED0C6B95F704E01E03E5CE8861C4E645E7",
+    "amount_ton": 890118.173387857,
+    "summary": "FFCD…645E7, from our 11 Nov, 16 Nov and 18 Nov stories, sent ≈890,118 GRAM to Bybit 7. That is 0.8× its previous 7-day maximum on this route (≈1.15M GRAM)."
+  },
+  "post_text": "21 Nov UTC: FFCD…645E7, from our 11 Nov, 16 Nov and 18 Nov stories, sent ≈890,118 #GRAM (#Toncoin) to Bybit 7. That is 0.8× its previous 7-day maximum on this route (≈1.15M GRAM). #TON Weather: https://feeltheblock.cc/weather/2026-11-21",
+  "fans": [
+    {
+      "id": "fan__a7512e3752",
+      "type": "fan_out",
+      "total_ton": 3209838.7349701547,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__679b8e8dd5",
+      "type": "fan_out",
+      "total_ton": 1569929.96587953,
+      "participant_count": 17
+    },
+    {
+      "id": "new__64c27b97d6",
+      "type": "new_wallet_funding",
+      "total_ton": 909381,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__d606d0a991",
+      "type": "fan_out",
+      "total_ton": 846148,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__ac8b42675a",
+      "type": "fan_out",
+      "total_ton": 756011.22975851,
+      "participant_count": 9
+    },
+    {
+      "id": "fan__60dce6a9f7",
+      "type": "fan_out",
+      "total_ton": 571965.635218607,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__198d8eccfd",
+      "type": "fan_out",
+      "total_ton": 512152,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__84d533c6fd",
+      "type": "fan_out",
+      "total_ton": 371634.006210586,
+      "participant_count": 11
+    },
+    {
+      "id": "fan__14a920c45a",
+      "type": "fan_out",
+      "total_ton": 349269.33495372,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__ffc12a04e7",
+      "type": "fan_out",
+      "total_ton": 280000,
+      "participant_count": 4
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-21"
+}

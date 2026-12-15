@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-28",
+  "cutoff": "2026-11-29T00:00:00Z",
+  "has_story": false,
+  "main_story": null,
+  "post_text": "",
+  "fans": [
+    {
+      "id": "fan__548fa78310",
+      "type": "fan_out",
+      "total_ton": 890742.19848439,
+      "participant_count": 13
+    },
+    {
+      "id": "fan__3a31a741f5",
+      "type": "fan_out",
+      "total_ton": 783388,
+      "participant_count": 3
+    },
+    {
+      "id": "new__c2158ee39d",
+      "type": "new_wallet_funding",
+      "total_ton": 569917,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__72eb553f98",
+      "type": "fan_out",
+      "total_ton": 538590,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__0fe771754e",
+      "type": "fan_out",
+      "total_ton": 503982.531912979,
+      "participant_count": 22
+    },
+    {
+      "id": "new__f1e1aada8d",
+      "type": "new_wallet_funding",
+      "total_ton": 458214,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__18788155ee",
+      "type": "fan_out",
+      "total_ton": 147000,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__7091de0391",
+      "type": "fan_out",
+      "total_ton": 106757.705888469,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__69c4a601b7",
+      "type": "fan_out",
+      "total_ton": 80270.220340057,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__6ee02f771c",
+      "type": "fan_out",
+      "total_ton": 58587.69,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-28"
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "cutoff": "2026-12-11T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:0F956925D8E1E32E5189E35100ADEF828BE779D079C6D8B966B2209FCCE213D4",
+    "amount_ton": 7649719,
+    "summary": "0F95…213D4, from our 11 Nov story, split ≈7.65M GRAM between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F. -1:F40E…E3F63F is the second address ending in …E3F63F since our 15 Nov story."
+  },
+  "post_text": "10 Dec UTC: 0F95…213D4, from our 11 Nov story, split ≈7.65M #GRAM (#Toncoin) between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F. -1:F40E…E3F63F is the second address ending in …E3F63F since our 15 Nov story. #TON Weather: https://feeltheblock.cc/weather/2026-12-10",
+  "fans": [
+    {
+      "id": "fan__a93046331b",
+      "type": "fan_out",
+      "total_ton": 7649719,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__afcea6256f",
+      "type": "fan_out",
+      "total_ton": 4435120.74746398,
+      "participant_count": 16
+    },
+    {
+      "id": "fan__3a85d67b65",
+      "type": "fan_out",
+      "total_ton": 3720309,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__b2fbc078f4",
+      "type": "fan_out",
+      "total_ton": 1313600,
+      "participant_count": 7
+    },
+    {
+      "id": "fan__f0518ff2a2",
+      "type": "fan_out",
+      "total_ton": 743845.96217241,
+      "participant_count": 9
+    },
+    {
+      "id": "fan__1f0db9ca17",
+      "type": "fan_out",
+      "total_ton": 72241.63,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-10"
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-11",
+  "cutoff": "2026-12-12T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "exchange",
+    "address": "0:F4B622F039D37154A2A21C2F2D66CDC9B08B479FDBE840E3E4886A33B4E9E1DB",
+    "amount_ton": 670864.412131657,
+    "summary": "F4B6…9E1DB, from our 3 Dec, 4 Dec, 5 Dec and 9 Dec stories, sent ≈670,864 GRAM to Coinbase. That is 1.1× its previous 7-day maximum on this route (≈614,172 GRAM)."
+  },
+  "post_text": "11 Dec UTC: F4B6…9E1DB, from our 3 Dec, 4 Dec, 5 Dec and 9 Dec stories, sent ≈670,864 #GRAM (#Toncoin) to Coinbase. That is 1.1× its previous 7-day maximum on this route (≈614,172 GRAM). #TON Weather: https://feeltheblock.cc/weather/2026-12-11",
+  "fans": [
+    {
+      "id": "fan__0f160a059f",
+      "type": "fan_out",
+      "total_ton": 2272005,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__8bac5e0d00",
+      "type": "fan_out",
+      "total_ton": 1441438.78321389,
+      "participant_count": 14
+    },
+    {
+      "id": "new__1fabcf6579",
+      "type": "new_wallet_funding",
+      "total_ton": 611700,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__85d8e82319",
+      "type": "fan_out",
+      "total_ton": 450000,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__71dab42139",
+      "type": "fan_out",
+      "total_ton": 397286,
+      "participant_count": 4
+    },
+    {
+      "id": "new__16d7260a51",
+      "type": "new_wallet_funding",
+      "total_ton": 370409.109865436,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__a6e4ec7b89",
+      "type": "fan_out",
+      "total_ton": 284172.830175774,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__89d7ccccdd",
+      "type": "fan_out",
+      "total_ton": 118502.11759000001,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__3dc0287079",
+      "type": "fan_out",
+      "total_ton": 100594,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__96c958ccb2",
+      "type": "fan_out",
+      "total_ton": 82755,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-11"
+}

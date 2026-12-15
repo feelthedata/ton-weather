@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-10",
+  "cutoff": "2026-11-11T00:00:00Z",
+  "has_story": false,
+  "main_story": null,
+  "post_text": "",
+  "fans": [
+    {
+      "id": "fan__c77e84d359",
+      "type": "fan_out",
+      "total_ton": 586217,
+      "participant_count": 3
+    },
+    {
+      "id": "new__011eb979dd",
+      "type": "new_wallet_funding",
+      "total_ton": 440862.5,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__f1a132e1cb",
+      "type": "fan_out",
+      "total_ton": 306014.517,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__cc3322db44",
+      "type": "fan_out",
+      "total_ton": 256528.134063643,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__a6e97c8dcc",
+      "type": "fan_out",
+      "total_ton": 228201,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__9be01bc587",
+      "type": "fan_out",
+      "total_ton": 142997.318569,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__a663d78004",
+      "type": "fan_out",
+      "total_ton": 65859.2690421,
+      "participant_count": 10
+    },
+    {
+      "id": "fan__1d8f409c13",
+      "type": "fan_in",
+      "total_ton": 14736.262081709,
+      "participant_count": 6
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-10"
+}

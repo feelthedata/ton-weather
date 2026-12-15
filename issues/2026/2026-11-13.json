@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-13",
+  "cutoff": "2026-11-14T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:E2DE7C16A1A556B2D3967A9680462CA17AA44F57101BEAF4E30018B811F5F180",
+    "amount_ton": 1268845.7,
+    "summary": "E2DE…5F180, from our 9 Nov story, split ≈1.27M GRAM between 8 new addresses. All 8 sent GRAM to Coinbase before midnight."
+  },
+  "post_text": "13 Nov UTC: E2DE…5F180, from our 9 Nov story, split ≈1.27M GRAM between 8 new addresses. All 8 sent GRAM to Coinbase before midnight. TON Weather: https://t.me/feeltheblock/11",
+  "fans": [
+    {
+      "id": "fan__735af5e072",
+      "type": "fan_out",
+      "total_ton": 2135844.34652646,
+      "participant_count": 15
+    },
+    {
+      "id": "fan__f712d42c62",
+      "type": "fan_out",
+      "total_ton": 1008621.8509,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__336be99816",
+      "type": "fan_out",
+      "total_ton": 484205.831777437,
+      "participant_count": 4
+    },
+    {
+      "id": "new__80d5228704",
+      "type": "new_wallet_funding",
+      "total_ton": 468598.2,
+      "participant_count": 3
+    },
+    {
+      "id": "new__051809a5c3",
+      "type": "new_wallet_funding",
+      "total_ton": 451422.5,
+      "participant_count": 2
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-13"
+}

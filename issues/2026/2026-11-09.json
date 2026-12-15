@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-09",
+  "cutoff": "2026-11-10T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:D0A7DB3C82C76E7DF06AE2C3F855B9DC071DB91E0BF1507B947A62E567BE9D30",
+    "amount_ton": 1178750.5013,
+    "summary": "D0A7…E9D30 split ≈1.18M GRAM between 8 addresses. 3 of the 8 recipients sent GRAM to Bybit 7, Bybit 9, Coinbase and OKX before midnight."
+  },
+  "post_text": "9 Nov UTC: D0A7…E9D30 split ≈1.18M GRAM between 8 addresses. 3 of the 8 recipients sent GRAM to Bybit 7, Bybit 9, Coinbase and OKX before midnight. TON Weather: https://t.me/feeltheblock/7",
+  "fans": [
+    {
+      "id": "fan__aaff920d71",
+      "type": "fan_out",
+      "total_ton": 2870806,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__a0ef2835e4",
+      "type": "fan_out",
+      "total_ton": 2618721.44083939,
+      "participant_count": 10
+    },
+    {
+      "id": "fan__2e0f6466bb",
+      "type": "fan_out",
+      "total_ton": 2201683.5013,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__74609c8016",
+      "type": "fan_out",
+      "total_ton": 1288319,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__ff5b8a20de",
+      "type": "fan_out",
+      "total_ton": 920923.72129698,
+      "participant_count": 10
+    },
+    {
+      "id": "fan__499301659b",
+      "type": "fan_out",
+      "total_ton": 781594.748146154,
+      "participant_count": 7
+    },
+    {
+      "id": "new__f2d2a5c17a",
+      "type": "new_wallet_funding",
+      "total_ton": 542585.614696941,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__da52b59fb5",
+      "type": "fan_out",
+      "total_ton": 320000,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__efe085cfa1",
+      "type": "fan_out",
+      "total_ton": 313885,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__d60fe797bc",
+      "type": "fan_out",
+      "total_ton": 262559.82348211,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-09"
+}

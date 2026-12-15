@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-12",
+  "cutoff": "2026-11-13T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "awakening",
+    "address": "0:46B4EF54E85294A83F6E8D01A3523FEF68E78081096EC362B8FA1298B17C1DA5",
+    "amount_ton": 14019999.999562375,
+    "summary": "46B4…C1DA5 woke up after 329 days of silence. Later that day it received ≈14.02M GRAM from unlabelled 27E4…244F4."
+  },
+  "post_text": "12 Nov UTC: 46B4…C1DA5 woke up after 329 days of silence. Later that day it received ≈14.02M GRAM from unlabelled 27E4…244F4. TON Weather: https://t.me/feeltheblock/10",
+  "fans": [
+    {
+      "id": "fan__610e99f5cb",
+      "type": "fan_out",
+      "total_ton": 2363234,
+      "participant_count": 15
+    },
+    {
+      "id": "fan__9777204ca8",
+      "type": "fan_out",
+      "total_ton": 1370463.75164635,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__5cad48e162",
+      "type": "fan_out",
+      "total_ton": 1186150,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__1dc4d8458f",
+      "type": "fan_out",
+      "total_ton": 1087905.8509,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__fb3ccd7daf",
+      "type": "fan_out",
+      "total_ton": 948926,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__6a0e8b59dc",
+      "type": "fan_out",
+      "total_ton": 774566,
+      "participant_count": 3
+    },
+    {
+      "id": "new__760721c6b7",
+      "type": "new_wallet_funding",
+      "total_ton": 768920.28,
+      "participant_count": 5
+    },
+    {
+      "id": "new__823f5801bd",
+      "type": "new_wallet_funding",
+      "total_ton": 573259.9,
+      "participant_count": 3
+    },
+    {
+      "id": "new__55675abaca",
+      "type": "new_wallet_funding",
+      "total_ton": 556950.77,
+      "participant_count": 2
+    },
+    {
+      "id": "new__ac05cab766",
+      "type": "new_wallet_funding",
+      "total_ton": 254210.6985,
+      "participant_count": 2
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-12"
+}

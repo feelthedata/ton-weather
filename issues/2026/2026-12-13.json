@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-13",
+  "cutoff": "2026-12-14T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:64923F213228A7A2D7ACF113741D8C2AF2C502AFD7949E8D4B7DC29FF199DD28",
+    "amount_ton": 1039403,
+    "summary": "6492…9DD28 split ≈1.04M GRAM between 3 addresses. One recipient sent ≈200,000 GRAM to unlabelled DCD9…3A156. The counterparty DCD9…3A156 appeared in our 27 Nov story."
+  },
+  "post_text": "13 Dec UTC: 6492…9DD28 split ≈1.04M #GRAM (#Toncoin) between 3 addresses. One recipient sent ≈200,000 GRAM to unlabelled DCD9…3A156. The counterparty DCD9…3A156 appeared in our 27 Nov story. #TON Weather: https://feeltheblock.cc/weather/2026-12-13",
+  "fans": [
+    {
+      "id": "fan__0d6d5ff90d",
+      "type": "fan_out",
+      "total_ton": 1116803,
+      "participant_count": 3
+    },
+    {
+      "id": "new__648bcff7c5",
+      "type": "new_wallet_funding",
+      "total_ton": 825181.0627317401,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__2084c48423",
+      "type": "fan_out",
+      "total_ton": 387812.198032,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__7bf0cc2bfc",
+      "type": "fan_out",
+      "total_ton": 256528.134063642,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__5480a834d5",
+      "type": "fan_out",
+      "total_ton": 185000,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__b3bbc9ec80",
+      "type": "fan_out",
+      "total_ton": 173999.85,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__7a1b6789e5",
+      "type": "fan_out",
+      "total_ton": 100452.26172484,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__8327c2cd23",
+      "type": "fan_out",
+      "total_ton": 77684.55111961601,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__9cd44304e4",
+      "type": "fan_out",
+      "total_ton": 70355.22401171,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__a361ec206a",
+      "type": "fan_in",
+      "total_ton": 2203.338616008,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-13"
+}

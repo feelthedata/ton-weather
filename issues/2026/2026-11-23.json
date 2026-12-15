@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-23",
+  "cutoff": "2026-11-24T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:E2DE7C16A1A556B2D3967A9680462CA17AA44F57101BEAF4E30018B811F5F180",
+    "amount_ton": 2446657,
+    "summary": "E2DE…5F180, from our 9 Nov, 13 Nov and 19 Nov stories, split ≈2.45M GRAM between 10 new addresses. All 10 sent GRAM to Coinbase before midnight."
+  },
+  "post_text": "23 Nov UTC: E2DE…5F180, from our 9 Nov, 13 Nov and 19 Nov stories, split ≈2.45M #GRAM (#Toncoin) between 10 new addresses. All 10 sent GRAM to Coinbase before midnight. #TON Weather: https://feeltheblock.cc/weather/2026-11-23",
+  "fans": [
+    {
+      "id": "fan__d685f8a84e",
+      "type": "fan_out",
+      "total_ton": 3923720.60077637,
+      "participant_count": 17
+    },
+    {
+      "id": "fan__888dada6db",
+      "type": "fan_out",
+      "total_ton": 3661077.185708094,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__d4c28da3f7",
+      "type": "fan_out",
+      "total_ton": 1768245.4664,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__dd1ae2d3c5",
+      "type": "fan_out",
+      "total_ton": 1489025.4618754,
+      "participant_count": 18
+    },
+    {
+      "id": "fan__6a7aa5ccb4",
+      "type": "fan_out",
+      "total_ton": 1372229.011118115,
+      "participant_count": 18
+    },
+    {
+      "id": "new__ea027aaeb4",
+      "type": "new_wallet_funding",
+      "total_ton": 1082193.01,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__bd99b568d6",
+      "type": "fan_out",
+      "total_ton": 849313.348339,
+      "participant_count": 4
+    },
+    {
+      "id": "new__036ed9a87e",
+      "type": "new_wallet_funding",
+      "total_ton": 785092.386031845,
+      "participant_count": 3
+    },
+    {
+      "id": "new__b0d0f5888d",
+      "type": "new_wallet_funding",
+      "total_ton": 721780,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__fc9c7e56f2",
+      "type": "fan_out",
+      "total_ton": 234500,
+      "participant_count": 4
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-23"
+}

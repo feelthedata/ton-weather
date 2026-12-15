@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-22",
+  "cutoff": "2026-11-23T00:00:00Z",
+  "has_story": false,
+  "main_story": null,
+  "post_text": "",
+  "fans": [
+    {
+      "id": "fan__53fa02d4e5",
+      "type": "fan_out",
+      "total_ton": 1161648.08846192,
+      "participant_count": 13
+    },
+    {
+      "id": "fan__27aa7c3845",
+      "type": "fan_out",
+      "total_ton": 1119423,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__d8345e7f41",
+      "type": "fan_out",
+      "total_ton": 715202.1659895501,
+      "participant_count": 16
+    },
+    {
+      "id": "fan__3143ccaf5a",
+      "type": "fan_out",
+      "total_ton": 322000,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__2f896c2ae0",
+      "type": "fan_out",
+      "total_ton": 146541.906965712,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__1941458099",
+      "type": "fan_out",
+      "total_ton": 110500,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__a7217e74d0",
+      "type": "fan_out",
+      "total_ton": 64099.478229955,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__b2445ec135",
+      "type": "fan_in",
+      "total_ton": 7009.27200583,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__1420d17c2a",
+      "type": "fan_in",
+      "total_ton": 2761,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-22"
+}

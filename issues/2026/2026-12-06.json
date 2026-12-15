@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-06",
+  "cutoff": "2026-12-07T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "awakening",
+    "address": "0:72AA7356A54D6D8EDBC59858CDA6985E300CEE0C23483EDC4D40B45D8E14AABE",
+    "amount_ton": 659889.804399194,
+    "summary": "72AA…4AABE woke up after 486 days of silence and received ≈659,890 GRAM from unlabelled 5FCA…61557."
+  },
+  "post_text": "6 Dec UTC: 72AA…4AABE woke up after 486 days of silence and received ≈659,890 #GRAM (#Toncoin) from unlabelled 5FCA…61557. #TON Weather: https://feeltheblock.cc/weather/2026-12-06",
+  "fans": [
+    {
+      "id": "fan__be8d78c983",
+      "type": "fan_out",
+      "total_ton": 3834826.6600768897,
+      "participant_count": 28
+    },
+    {
+      "id": "fan__b4315a50e2",
+      "type": "fan_out",
+      "total_ton": 730913.430296984,
+      "participant_count": 14
+    },
+    {
+      "id": "fan__e7281abad9",
+      "type": "fan_out",
+      "total_ton": 648872.035999251,
+      "participant_count": 7
+    },
+    {
+      "id": "fan__394365e476",
+      "type": "fan_out",
+      "total_ton": 520000,
+      "participant_count": 7
+    },
+    {
+      "id": "fan__507effd9d8",
+      "type": "fan_out",
+      "total_ton": 472650.071697463,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__dbb5e59df7",
+      "type": "fan_out",
+      "total_ton": 414969.96167887,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__888493ab06",
+      "type": "fan_out",
+      "total_ton": 400055,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__03990901ee",
+      "type": "fan_out",
+      "total_ton": 300000,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__9b12dbaf77",
+      "type": "fan_out",
+      "total_ton": 180137.260309715,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__6670c71ee4",
+      "type": "fan_out",
+      "total_ton": 177388.858496195,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-06"
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-25",
+  "cutoff": "2026-11-26T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:1FE2F25CD93806287E4218577AB873481CB238A8B3BB50808CA86E12B6D57102",
+    "amount_ton": 4758880,
+    "summary": "1FE2…57102 split ≈4.76M GRAM between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F. -1:F40E…E3F63F is the second address ending in …E3F63F since our 15 Nov story."
+  },
+  "post_text": "25 Nov UTC: 1FE2…57102 split ≈4.76M #GRAM (#Toncoin) between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F. -1:F40E…E3F63F is the second address ending in …E3F63F since our 15 Nov story. #TON Weather: https://feeltheblock.cc/weather/2026-11-25",
+  "fans": [
+    {
+      "id": "fan__7d9b7cc962",
+      "type": "fan_out",
+      "total_ton": 4758880,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__014fa62d79",
+      "type": "fan_out",
+      "total_ton": 1236367.71359393,
+      "participant_count": 18
+    },
+    {
+      "id": "fan__52d3ef75ba",
+      "type": "fan_out",
+      "total_ton": 1088474,
+      "participant_count": 3
+    },
+    {
+      "id": "new__8150f65813",
+      "type": "new_wallet_funding",
+      "total_ton": 1046665.005193993,
+      "participant_count": 2
+    },
+    {
+      "id": "new__74e43945d8",
+      "type": "new_wallet_funding",
+      "total_ton": 761888.998956815,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__7df4ce60e6",
+      "type": "fan_out",
+      "total_ton": 621363.312,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__136904c571",
+      "type": "fan_out",
+      "total_ton": 593497.803260817,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__59aaa58b0c",
+      "type": "fan_out",
+      "total_ton": 483601.75633015,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__4d1d2271cb",
+      "type": "fan_out",
+      "total_ton": 168485.712404605,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__eca3ea6e00",
+      "type": "fan_out",
+      "total_ton": 140000,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-25"
+}

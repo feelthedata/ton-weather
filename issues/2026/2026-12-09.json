@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-09",
+  "cutoff": "2026-12-10T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:29409375E023FF430FB63F55319266C7F3DBC91930B6997E1BEF10D8DCB422D7",
+    "amount_ton": 557811,
+    "summary": "2940…422D7 received its first funding of 557,811 GRAM from unlabelled C29A…1CE35. It sent ≈557,811 GRAM to Coinbase at 01:22 UTC. The counterparty is back."
+  },
+  "post_text": "9 Dec UTC: 2940…422D7 received its first funding of 557,811 #GRAM (#Toncoin) from unlabelled C29A…1CE35. It sent ≈557,811 GRAM to Coinbase at 01:22 UTC. The counterparty is back. #TON Weather: https://feeltheblock.cc/weather/2026-12-09",
+  "fans": [
+    {
+      "id": "fan__1f9518546d",
+      "type": "fan_out",
+      "total_ton": 4172599.84945146,
+      "participant_count": 17
+    },
+    {
+      "id": "fan__2f014d5bd4",
+      "type": "fan_out",
+      "total_ton": 1105009.00445786,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__6ea7caa4f1",
+      "type": "fan_out",
+      "total_ton": 756446,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__22011df963",
+      "type": "fan_out",
+      "total_ton": 728035.436358643,
+      "participant_count": 10
+    },
+    {
+      "id": "fan__8f4f7da6fd",
+      "type": "fan_out",
+      "total_ton": 400000,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__10c7dcdba2",
+      "type": "fan_out",
+      "total_ton": 216668.88401100202,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__8e0c3d520b",
+      "type": "fan_out",
+      "total_ton": 205187.741158174,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__728a0b6e88",
+      "type": "fan_out",
+      "total_ton": 160110.489998,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__5298a8692d",
+      "type": "fan_in",
+      "total_ton": 79417.99372263,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__f44eaa8136",
+      "type": "fan_in",
+      "total_ton": 72267.994578635,
+      "participant_count": 8
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-09"
+}

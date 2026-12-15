@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-08",
+  "cutoff": "2026-12-09T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:C29AD3B9D091BC3EF63028733ABD41F200D3781FA1A5B3D278F4EDD25541CE35",
+    "amount_ton": 1142357,
+    "summary": "C29A…1CE35, from our 24 Nov, 26 Nov, 1 Dec, 4 Dec and 5 Dec stories, split ≈1.14M GRAM between 3 addresses. All 3 sent GRAM to Coinbase and Kraken before midnight. One of the recipients, 91D5…961C8, appeared in our 4 Dec and 5 Dec stories."
+  },
+  "post_text": "8 Dec UTC: C29A…1CE35, from our 24 Nov, 26 Nov, 1 Dec, 4 Dec and 5 Dec stories, split ≈1.14M #GRAM (#Toncoin) between 3 addresses. All 3 sent GRAM to Coinbase and Kraken before midnight. #TON Weather: https://feeltheblock.cc/weather/2026-12-08",
+  "fans": [
+    {
+      "id": "fan__1ff229ab0b",
+      "type": "fan_out",
+      "total_ton": 2213405,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__efe9d7ba90",
+      "type": "fan_out",
+      "total_ton": 1271794.3432104199,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__6421729eaf",
+      "type": "fan_out",
+      "total_ton": 1099987.799,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__03f51530e9",
+      "type": "fan_out",
+      "total_ton": 1070050.26149994,
+      "participant_count": 16
+    },
+    {
+      "id": "fan__1127a937ae",
+      "type": "fan_out",
+      "total_ton": 790676.725663027,
+      "participant_count": 9
+    },
+    {
+      "id": "fan__ae1ce4bb80",
+      "type": "fan_out",
+      "total_ton": 480000,
+      "participant_count": 7
+    },
+    {
+      "id": "fan__ed7c419e22",
+      "type": "fan_out",
+      "total_ton": 342558.811172601,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__533b9a1940",
+      "type": "fan_out",
+      "total_ton": 110000.4,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__afa2ac4610",
+      "type": "fan_in",
+      "total_ton": 18001.100000001,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__9d74a3198d",
+      "type": "fan_in",
+      "total_ton": 14143.89,
+      "participant_count": 5
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-08"
+}

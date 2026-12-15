@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-30",
+  "cutoff": "2026-12-01T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "awakening",
+    "address": "0:60541FA2BFF31D8A99EC4F5886625D281ED6285B34DF7EC7C079545D028EC320",
+    "amount_ton": 7000000,
+    "summary": "6054…EC320 woke up after 195 days of silence and received 7M GRAM from unlabelled C960…BCE06."
+  },
+  "post_text": "30 Nov UTC: 6054…EC320 woke up after 195 days of silence and received 7M #GRAM (#Toncoin) from unlabelled C960…BCE06. #TON Weather: https://feeltheblock.cc/weather/2026-11-30",
+  "fans": [
+    {
+      "id": "fan__afaa1b0c81",
+      "type": "fan_out",
+      "total_ton": 9001137.61400459,
+      "participant_count": 22
+    },
+    {
+      "id": "fan__ea73bf22e8",
+      "type": "fan_out",
+      "total_ton": 4069700,
+      "participant_count": 15
+    },
+    {
+      "id": "fan__8630966d87",
+      "type": "fan_out",
+      "total_ton": 1513057.964401632,
+      "participant_count": 34
+    },
+    {
+      "id": "fan__615c31a185",
+      "type": "fan_out",
+      "total_ton": 1110857.985405586,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__f13e346e5a",
+      "type": "fan_out",
+      "total_ton": 853860.524,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__46d6f05881",
+      "type": "fan_out",
+      "total_ton": 507366.986324113,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__bf6f3c2b40",
+      "type": "fan_out",
+      "total_ton": 259000,
+      "participant_count": 7
+    },
+    {
+      "id": "fan__11854a4d63",
+      "type": "fan_out",
+      "total_ton": 257175,
+      "participant_count": 6
+    },
+    {
+      "id": "new__c7f7813a4f",
+      "type": "new_wallet_funding",
+      "total_ton": 155650,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__40ecd922f1",
+      "type": "fan_out",
+      "total_ton": 125064.834043831,
+      "participant_count": 4
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-30"
+}

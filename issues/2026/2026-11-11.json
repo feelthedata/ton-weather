@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-11",
+  "cutoff": "2026-11-12T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:0F956925D8E1E32E5189E35100ADEF828BE779D079C6D8B966B2209FCCE213D4",
+    "amount_ton": 8120462,
+    "summary": "0F95…213D4 split ≈8.12M GRAM between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F."
+  },
+  "post_text": "11 Nov UTC: 0F95…213D4 split ≈8.12M GRAM between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F. TON Weather: https://t.me/feeltheblock/9",
+  "fans": [
+    {
+      "id": "fan__f5fbc6a40d",
+      "type": "fan_out",
+      "total_ton": 9084151.27353164,
+      "participant_count": 22
+    },
+    {
+      "id": "fan__77cd2f19c9",
+      "type": "fan_in",
+      "total_ton": 8276339.14833244,
+      "participant_count": 29
+    },
+    {
+      "id": "fan__a5376c83eb",
+      "type": "fan_out",
+      "total_ton": 8120462,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__198f5d7440",
+      "type": "fan_out",
+      "total_ton": 2417822.95576887,
+      "participant_count": 15
+    },
+    {
+      "id": "fan__5b03cdf6f4",
+      "type": "fan_out",
+      "total_ton": 1943345.5,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__b0d04bfca9",
+      "type": "fan_out",
+      "total_ton": 1808606.8698,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__c784531475",
+      "type": "fan_out",
+      "total_ton": 1471758.428615992,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__691909415e",
+      "type": "fan_out",
+      "total_ton": 1027313.6,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__a568783302",
+      "type": "fan_out",
+      "total_ton": 796934.642479913,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__65a3bc428e",
+      "type": "fan_out",
+      "total_ton": 728952.42577,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-11"
+}

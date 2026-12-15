@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-17",
+  "cutoff": "2026-11-18T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:671F1B6E51418DE1E36040E1746A26271FB19FBDFF141105E199217D294B218C",
+    "amount_ton": 1416904.321,
+    "summary": "671F…B218C, from our 12 Nov, 16 Nov stories, split ≈1.42M GRAM between 4 addresses. 1 of the 4 recipients sent GRAM to OKX before midnight."
+  },
+  "post_text": "17 Nov UTC: 671F…B218C, from our 12 Nov, 16 Nov stories, split ≈1.42M #GRAM (#Toncoin) between 4 addresses. 1 of the 4 recipients sent GRAM to OKX before midnight. #TON Weather: https://feeltheblock.cc/weather/2026-11-17",
+  "fans": [
+    {
+      "id": "fan__d1f2a0d5c9",
+      "type": "fan_out",
+      "total_ton": 2115445.36401824,
+      "participant_count": 17
+    },
+    {
+      "id": "fan__420ab191bc",
+      "type": "fan_out",
+      "total_ton": 1779578.00350268,
+      "participant_count": 11
+    },
+    {
+      "id": "fan__115c6a4ccb",
+      "type": "fan_out",
+      "total_ton": 1453739.418,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__8aea3d03f2",
+      "type": "fan_out",
+      "total_ton": 649997.058929234,
+      "participant_count": 8
+    },
+    {
+      "id": "new__748f2c6c20",
+      "type": "new_wallet_funding",
+      "total_ton": 635534.1,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__643d3206f8",
+      "type": "fan_out",
+      "total_ton": 604871.882808914,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__bd075b3cdb",
+      "type": "fan_out",
+      "total_ton": 597105.816531,
+      "participant_count": 7
+    },
+    {
+      "id": "fan__baa9ec6098",
+      "type": "fan_out",
+      "total_ton": 558742.046357665,
+      "participant_count": 4
+    },
+    {
+      "id": "new__4e9f980649",
+      "type": "new_wallet_funding",
+      "total_ton": 502303.8,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__0b14c6f81c",
+      "type": "fan_out",
+      "total_ton": 300000,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-11-17"
+}
