@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-15",
+  "cutoff": "2026-12-16T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "exchange",
+    "address": "0:1238DECDC8481117FB9EE2F34C202BFC17CA0B5350C1AE4DB6CB1505A544F534",
+    "amount_ton": 600000,
+    "summary": "1238…4F534 received 600,000 GRAM from Bybit 7. At 09:59 UTC it sent ≈600,000 GRAM to MEXC 3."
+  },
+  "post_text": "15 Dec UTC: 1238…4F534 received 600,000 #GRAM (#Toncoin) from Bybit 7. At 09:59 UTC it sent ≈600,000 GRAM to MEXC 3. #TON Weather: https://feeltheblock.cc/weather/2026-12-15",
+  "fans": [
+    {
+      "id": "fan__cdef2f7ee6",
+      "type": "fan_out",
+      "total_ton": 1937447.5572856,
+      "participant_count": 23
+    },
+    {
+      "id": "fan__27652c9c67",
+      "type": "fan_out",
+      "total_ton": 1933269,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__b42ea623a2",
+      "type": "fan_out",
+      "total_ton": 1608577.5637955389,
+      "participant_count": 24
+    },
+    {
+      "id": "fan__3eb332cea8",
+      "type": "fan_out",
+      "total_ton": 918200,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__5606c6c89c",
+      "type": "fan_out",
+      "total_ton": 583093,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__3b07a9c2f3",
+      "type": "fan_out",
+      "total_ton": 497193.74889600003,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__3b173274a6",
+      "type": "fan_out",
+      "total_ton": 493479,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__7de68b015f",
+      "type": "fan_out",
+      "total_ton": 416750.34609288897,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__197bd06ce0",
+      "type": "fan_out",
+      "total_ton": 274051.6,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__5007271a6c",
+      "type": "fan_out",
+      "total_ton": 272186.191291876,
+      "participant_count": 5
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-15"
+}
