@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-18",
+  "cutoff": "2026-12-19T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:E2DE7C16A1A556B2D3967A9680462CA17AA44F57101BEAF4E30018B811F5F180",
+    "amount_ton": 3377887.17636275,
+    "summary": "E2DE…5F180, from our 19 Nov, 23 Nov, 4 Dec, 5 Dec, 12 Dec and 14 Dec stories, split ≈3.38M GRAM between 12 addresses. One of the recipients, 91D5…961C8, appeared in our 4 Dec, 5 Dec, 8 Dec, 12 Dec and 14 Dec stories."
+  },
+  "post_text": "18 Dec UTC: E2DE…5F180, from our 19 Nov, 23 Nov, 4 Dec, 5 Dec, 12 Dec and 14 Dec stories, split ≈3.38M #GRAM (#Toncoin) between 12 addresses. #TON Weather: https://feeltheblock.cc/weather/2026-12-18",
+  "fans": [
+    {
+      "id": "fan__dc155b0605",
+      "type": "fan_out",
+      "total_ton": 5785304,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__724244300f",
+      "type": "fan_out",
+      "total_ton": 3910113.17636275,
+      "participant_count": 15
+    },
+    {
+      "id": "fan__c5328d0a9e",
+      "type": "fan_out",
+      "total_ton": 2179437,
+      "participant_count": 7
+    },
+    {
+      "id": "new__6ba8fa8427",
+      "type": "new_wallet_funding",
+      "total_ton": 1109665,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__d4f1ca37ac",
+      "type": "fan_in",
+      "total_ton": 1000001,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__ffdbded5f8",
+      "type": "fan_out",
+      "total_ton": 990016.40256,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__43f3f77d01",
+      "type": "fan_out",
+      "total_ton": 956642.07172387,
+      "participant_count": 14
+    },
+    {
+      "id": "new__17ef6d0e50",
+      "type": "new_wallet_funding",
+      "total_ton": 945946.30810806,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__38a6bbe9cb",
+      "type": "fan_out",
+      "total_ton": 913802.941538079,
+      "participant_count": 9
+    },
+    {
+      "id": "new__ec7cc98bc7",
+      "type": "new_wallet_funding",
+      "total_ton": 708226,
+      "participant_count": 2
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-18"
+}
