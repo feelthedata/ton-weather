@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "cutoff": "2026-12-25T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:684ACBCEE6BC022072913CF3925C35FE4F46F4F0C8485423DA4835E80EA9181D",
+    "amount_ton": 1176796,
+    "summary": "684A…9181D split ≈1.18M GRAM between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F. Two of them are back from our 25 Nov and 10 Dec stories."
+  },
+  "post_text": "24 Dec UTC: 684A…9181D split ≈1.18M #GRAM (#Toncoin) between 3 addresses; 2 recipients and 1 onward destination share ending E3F63F. Two of them are back from our 25 Nov and 10 Dec stories. #TON Weather: https://feeltheblock.cc/weather/2026-12-24",
+  "fans": [
+    {
+      "id": "fan__30a08a04ce",
+      "type": "fan_out",
+      "total_ton": 2259067.97186478,
+      "participant_count": 23
+    },
+    {
+      "id": "fan__c5ab4c319e",
+      "type": "fan_out",
+      "total_ton": 1176796,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__8517f099e3",
+      "type": "fan_out",
+      "total_ton": 1066228.838040354,
+      "participant_count": 16
+    },
+    {
+      "id": "fan__d82a296b81",
+      "type": "fan_out",
+      "total_ton": 1034259.468,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__d35bb22ac3",
+      "type": "fan_out",
+      "total_ton": 702299,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__96f78b30dd",
+      "type": "fan_out",
+      "total_ton": 588164.324,
+      "participant_count": 9
+    },
+    {
+      "id": "fan__a6a6d28c54",
+      "type": "fan_out",
+      "total_ton": 527369.7960952,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__ebb116aea6",
+      "type": "fan_out",
+      "total_ton": 472358.506493,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__f848222c34",
+      "type": "fan_out",
+      "total_ton": 451145.66751292296,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__ad9f1a8498",
+      "type": "fan_out",
+      "total_ton": 408764,
+      "participant_count": 5
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-24"
+}
