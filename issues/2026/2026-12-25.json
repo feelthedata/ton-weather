@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-25",
+  "cutoff": "2026-12-26T00:00:00Z",
+  "has_story": false,
+  "main_story": null,
+  "post_text": "25 Dec UTC: Our 23 Dec story about E2DE…5F180: recipients received ≈1.21M #GRAM (#Toncoin) and have sent ≈1.08M GRAM to exchanges. #TON Weather: https://feeltheblock.cc/weather/2026-12-25",
+  "fans": [
+    {
+      "id": "fan__b01f8d6f2a",
+      "type": "fan_out",
+      "total_ton": 1803660.9432580401,
+      "participant_count": 15
+    },
+    {
+      "id": "fan__76d4034477",
+      "type": "fan_out",
+      "total_ton": 700753.90254678,
+      "participant_count": 22
+    },
+    {
+      "id": "fan__505b25a725",
+      "type": "fan_out",
+      "total_ton": 493000,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__f54b3cd31c",
+      "type": "fan_out",
+      "total_ton": 464485.8689622,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__7649e5974c",
+      "type": "fan_out",
+      "total_ton": 452066.582889072,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__04e66c6d36",
+      "type": "fan_out",
+      "total_ton": 351638.50333579,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__941b4a7591",
+      "type": "fan_out",
+      "total_ton": 149908.211887091,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__e93ac6ac8b",
+      "type": "fan_out",
+      "total_ton": 137440.82200000001,
+      "participant_count": 17
+    },
+    {
+      "id": "fan__84817c4541",
+      "type": "fan_out",
+      "total_ton": 99701.990271458,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__11f24496ff",
+      "type": "fan_out",
+      "total_ton": 69105.674890746,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-25"
+}
