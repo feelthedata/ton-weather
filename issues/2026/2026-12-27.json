@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-27",
+  "cutoff": "2026-12-28T00:00:00Z",
+  "has_story": false,
+  "main_story": null,
+  "post_text": "",
+  "fans": [
+    {
+      "id": "fan__843f3af93f",
+      "type": "fan_out",
+      "total_ton": 2502412.17559598,
+      "participant_count": 11
+    },
+    {
+      "id": "fan__63ab722b0b",
+      "type": "fan_out",
+      "total_ton": 1361117.1802640301,
+      "participant_count": 24
+    },
+    {
+      "id": "fan__e3187d4acc",
+      "type": "fan_out",
+      "total_ton": 621000,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__f4df24758d",
+      "type": "fan_out",
+      "total_ton": 482016.123768457,
+      "participant_count": 22
+    },
+    {
+      "id": "fan__53f220c7c1",
+      "type": "fan_out",
+      "total_ton": 251865.12815033202,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__417b251e7c",
+      "type": "fan_out",
+      "total_ton": 203301,
+      "participant_count": 4
+    },
+    {
+      "id": "fan__fb9e290c40",
+      "type": "fan_out",
+      "total_ton": 131987.980539715,
+      "participant_count": 8
+    },
+    {
+      "id": "fan__a1a0792607",
+      "type": "fan_out",
+      "total_ton": 98271.648,
+      "participant_count": 12
+    },
+    {
+      "id": "fan__56cd688c74",
+      "type": "fan_out",
+      "total_ton": 71800,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__068575e4ea",
+      "type": "fan_out",
+      "total_ton": 26107.679900175,
+      "participant_count": 3
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-27"
+}
