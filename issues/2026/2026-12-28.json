@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-28",
+  "cutoff": "2026-12-29T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "connection",
+    "address": "0:7D98F8B716B87B2F807A039FDFC1FF025EBF5F7BE79214A79807CE217FCD938C",
+    "amount_ton": 1529814.473345142,
+    "summary": "2 new TON addresses received ≈1.53M GRAM from 2 senders. The funding address 118E…3125E appeared in our 26 Dec story."
+  },
+  "post_text": "28 Dec UTC: 2 new TON addresses received ≈1.53M #GRAM (#Toncoin) from 2 senders. The funding address 118E…3125E appeared in our 26 Dec story. #TON Weather: https://feeltheblock.cc/weather/2026-12-28",
+  "fans": [
+    {
+      "id": "fan__584faa8a7d",
+      "type": "fan_out",
+      "total_ton": 3575873.69883816,
+      "participant_count": 12
+    },
+    {
+      "id": "new__614e6bd0cd",
+      "type": "new_wallet_funding",
+      "total_ton": 1529814.473345142,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__7ddcf846a2",
+      "type": "fan_out",
+      "total_ton": 1449063.38418511,
+      "participant_count": 28
+    },
+    {
+      "id": "fan__d130593508",
+      "type": "fan_out",
+      "total_ton": 1299479.7,
+      "participant_count": 30
+    },
+    {
+      "id": "fan__a557d0541f",
+      "type": "fan_out",
+      "total_ton": 1217438.19957987,
+      "participant_count": 20
+    },
+    {
+      "id": "fan__063dae5d25",
+      "type": "fan_out",
+      "total_ton": 1078164.094047,
+      "participant_count": 15
+    },
+    {
+      "id": "fan__711e85fbf3",
+      "type": "fan_out",
+      "total_ton": 1035803.092,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__9296adb987",
+      "type": "fan_out",
+      "total_ton": 598000,
+      "participant_count": 7
+    },
+    {
+      "id": "new__754f50de16",
+      "type": "new_wallet_funding",
+      "total_ton": 450526.938812677,
+      "participant_count": 2
+    },
+    {
+      "id": "fan__145199aa51",
+      "type": "fan_out",
+      "total_ton": 310875.157063709,
+      "participant_count": 5
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-28"
+}
