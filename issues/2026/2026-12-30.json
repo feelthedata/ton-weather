@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-30",
+  "cutoff": "2026-12-31T00:00:00Z",
+  "has_story": true,
+  "main_story": {
+    "type": "exchange",
+    "address": "0:A4EA34C9E53EC1C84D3420726E3EF292D4086DBC029C9C632277FA0B6E1686C3",
+    "amount_ton": 1099165.79070143,
+    "summary": "A4EA…686C3 received ≈1.1M GRAM from KuCoin. At 18:17 UTC it sent 400 GRAM to Crypto.com."
+  },
+  "post_text": "30 Dec UTC: A4EA…686C3 received ≈1.1M #GRAM (#Toncoin) from KuCoin. At 18:17 UTC it sent 400 GRAM to Crypto.com. #TON Weather: https://feeltheblock.cc/weather/2026-12-30",
+  "fans": [
+    {
+      "id": "fan__27a07efbde",
+      "type": "fan_out",
+      "total_ton": 2847054.29437217,
+      "participant_count": 23
+    },
+    {
+      "id": "fan__6d2001ef84",
+      "type": "fan_out",
+      "total_ton": 2040124.143795487,
+      "participant_count": 23
+    },
+    {
+      "id": "fan__9554ef01e6",
+      "type": "fan_out",
+      "total_ton": 1533775,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__32b2c62858",
+      "type": "fan_out",
+      "total_ton": 977707.214054,
+      "participant_count": 19
+    },
+    {
+      "id": "fan__a9c7ab3ddf",
+      "type": "fan_out",
+      "total_ton": 792907.3223776,
+      "participant_count": 5
+    },
+    {
+      "id": "fan__2767fd76bb",
+      "type": "fan_out",
+      "total_ton": 605641,
+      "participant_count": 12
+    },
+    {
+      "id": "fan__e84a814292",
+      "type": "fan_out",
+      "total_ton": 580000,
+      "participant_count": 6
+    },
+    {
+      "id": "fan__4378b171ef",
+      "type": "fan_out",
+      "total_ton": 398378.089756,
+      "participant_count": 3
+    },
+    {
+      "id": "fan__09f2659368",
+      "type": "fan_out",
+      "total_ton": 321413.569487,
+      "participant_count": 7
+    },
+    {
+      "id": "fan__ec34011c0a",
+      "type": "fan_out",
+      "total_ton": 320127,
+      "participant_count": 6
+    }
+  ],
+  "url": "https://feeltheblock.cc/weather/2026-12-30"
+}
